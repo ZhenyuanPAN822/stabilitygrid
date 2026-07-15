@@ -1,0 +1,7 @@
+id,name,type,total_assets,cash,liquid_assets,securities,loans,deposits,short_term_funding,long_term_debt,equity,rwa,insured_deposit_share,deposit_beta,market_depth,notes
+CEN,Centauri Global Bank,g_sib,515000,42100,55300,90800,296000,342000,54800,65400,52800,361000,0.81,0.28,2.20,Diversified global balance sheet
+PAC,Pacific National Bank,g_sib,384000,31800,44900,72100,218000,251000,41700,49300,39400,269000,0.78,0.31,2.00,National retail and corporate bank
+AGR,Agri Cooperative Bank,cooperative_bank,76000,6900,9800,12600,43900,63100,1300,3600,7000,52100,0.93,0.18,0.95,Granular rural deposits
+MUN,Municipal Savings Network,thrift,92500,7600,11500,18400,52100,75400,2200,6500,8400,63400,0.89,0.20,1.05,Public-sector and household deposits
+CLR,Clearwater Custody,custody_bank,168000,18200,24700,42600,71600,96300,22500,31100,18200,109000,0.84,0.22,1.85,Custody and payment services
+STB,Stonebridge Dealer,broker_dealer,88000,7200,10400,38200,22100,600,44100,26600,8700,59400,0.04,0.70,1.35,Dealer with committed bank lines

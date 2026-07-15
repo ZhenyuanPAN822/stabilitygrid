@@ -1,0 +1,6 @@
+id,name,type,total_assets,cash,liquid_assets,securities,loans,deposits,short_term_funding,long_term_debt,equity,rwa,insured_deposit_share,deposit_beta,market_depth,notes
+EON,Eon Life Group,insurer,176000,6200,12400,119000,21200,0,15400,28700,18400,58300,0.00,0.08,1.25,Life insurer with long-duration bond book
+SUM,Summit Bancorp,regional_bank,121000,5100,8300,23300,80100,92700,8700,9500,10100,88400,0.52,0.58,0.88,CRE and insurer credit lines
+FOR,Forge Commercial Bank,regional_bank,87000,3900,6200,15100,59400,67800,5600,6700,6900,63500,0.61,0.50,0.82,Middle-market lender
+GLB,Global Custody Bank,g_sib,334000,26700,38200,71200,184000,201000,54400,43800,34800,241000,0.79,0.31,2.00,Custody and collateral hub
+REA,Reassure Mutual,reinsurer,109000,4800,9100,74100,12300,0,10800,18900,12800,39700,0.00,0.05,1.15,Property catastrophe reinsurer

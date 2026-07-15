@@ -1,0 +1,14 @@
+lender_id,borrower_id,amount,lgd,secured_share,funding_dependency,instrument
+MET,ARC,7200,0.58,0.10,0.48,unsecured_term
+MET,BAY,4900,0.55,0.15,0.42,unsecured_term
+MET,APX,9600,0.34,0.82,0.72,reverse_repo
+ARC,BAY,2600,0.60,0.05,0.20,interbank
+ARC,NOR,1900,0.52,0.20,0.15,interbank
+BAY,ARC,3100,0.60,0.05,0.18,interbank
+BAY,RID,1300,0.48,0.10,0.10,interbank
+APX,ARC,4100,0.42,0.65,0.55,repo
+APX,BAY,2800,0.40,0.70,0.52,repo
+NOR,ARC,1700,0.56,0.15,0.18,interbank
+RID,BAY,900,0.50,0.05,0.08,interbank
+ARC,MET,2200,0.38,0.35,0.05,correspondent_balance
+BAY,MET,1800,0.38,0.35,0.05,correspondent_balance

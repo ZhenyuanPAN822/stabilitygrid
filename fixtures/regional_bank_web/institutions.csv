@@ -1,0 +1,7 @@
+id,name,type,total_assets,cash,liquid_assets,securities,loans,deposits,short_term_funding,long_term_debt,equity,rwa,insured_deposit_share,deposit_beta,market_depth,notes
+ARC,Arcadia Regional Bank,regional_bank,128000,5300,8400,24600,82300,98500,9100,6900,9800,92500,0.48,0.62,0.95,CRE-heavy regional lender
+BAY,Bayline Commercial Bank,regional_bank,94000,4200,7100,19800,58600,71400,7900,6400,8300,67700,0.57,0.55,0.90,Mid-market commercial franchise
+MET,Metro Clearing Bank,g_sib,285000,17200,26900,54800,169000,188000,38600,28100,24300,207000,0.72,0.38,1.70,Payments and correspondent hub
+RID,Ridge Credit Union,credit_union,31500,1900,3200,5200,20200,27100,800,900,2700,21400,0.86,0.28,0.70,Retail deposit base
+NOR,Northstar Savings,thrift,46600,2100,3800,9900,28900,38500,1700,2100,4300,32800,0.68,0.46,0.75,Mortgage and municipal securities
+APX,Apex Securities Dealer,broker_dealer,72000,3900,6200,31800,21800,900,42900,19400,6100,50200,0.05,0.75,1.25,Secured wholesale funding dependent

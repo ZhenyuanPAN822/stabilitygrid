@@ -1,0 +1,15 @@
+lender_id,borrower_id,amount,lgd,secured_share,funding_dependency,instrument
+ALP,PRM,19200,0.30,0.86,0.88,repo
+ALP,ORB,13700,0.31,0.84,0.86,repo
+UNI,PRM,14800,0.36,0.76,0.72,repo
+UNI,ORB,10100,0.38,0.72,0.68,repo
+CCP,PRM,8600,0.28,0.90,0.65,margin_credit
+CCP,ORB,6200,0.29,0.88,0.64,margin_credit
+PRM,CCP,10500,0.22,0.92,0.18,default_fund
+ORB,CCP,7400,0.22,0.92,0.18,default_fund
+PEN,PRM,9100,0.33,0.80,0.58,repo
+PEN,ORB,6700,0.34,0.78,0.55,repo
+PRM,ORB,5900,0.52,0.22,0.40,unsecured
+ORB,PRM,4800,0.54,0.18,0.38,unsecured
+UNI,CCP,12800,0.20,0.95,0.25,liquidity_facility
+ALP,UNI,9700,0.27,0.82,0.42,repo

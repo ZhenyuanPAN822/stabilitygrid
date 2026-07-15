@@ -1,0 +1,7 @@
+id,name,type,total_assets,cash,liquid_assets,securities,loans,deposits,short_term_funding,long_term_debt,equity,rwa,insured_deposit_share,deposit_beta,market_depth,notes
+PRM,Primegate Broker Dealer,broker_dealer,142000,5200,10900,68400,41200,1100,93200,35400,12300,101000,0.05,0.75,1.10,Prime brokerage and rates inventory
+ORB,Orbit Securities,broker_dealer,96000,3400,7200,45100,29400,700,62400,24300,8600,68400,0.03,0.72,0.95,Credit and structured products dealer
+ALP,Alpha Money Fund,money_market_fund,118000,8900,18600,72600,4400,0,83100,21400,9100,47700,0.00,0.10,1.45,Institutional prime fund
+CCP,Central Clearing House,ccp,77000,10200,15100,37400,6200,0,32600,24800,11600,28400,0.00,0.05,1.85,Central counterparty resources
+UNI,Union Universal Bank,g_sib,368000,24100,35500,74400,213000,239000,51600,43100,34300,266000,0.74,0.34,1.90,Dealer bank and custodian
+PEN,Horizon Pension Pool,pension_fund,205000,7600,16800,135000,25100,0,30900,24800,19800,80600,0.00,0.08,1.55,Leveraged liability-driven mandates

@@ -1,0 +1,17 @@
+lender_id,borrower_id,amount,lgd,secured_share,funding_dependency,instrument
+CEN,PAC,7400,0.42,0.32,0.16,interbank
+PAC,CEN,6800,0.42,0.32,0.14,interbank
+CEN,STB,9200,0.31,0.78,0.46,repo
+PAC,STB,7600,0.32,0.76,0.43,repo
+CLR,STB,5400,0.30,0.82,0.36,settlement_credit
+CEN,AGR,2100,0.45,0.28,0.10,interbank
+PAC,MUN,2600,0.44,0.30,0.11,interbank
+AGR,CEN,1800,0.28,0.52,0.03,correspondent_balance
+MUN,PAC,2200,0.28,0.52,0.03,correspondent_balance
+CLR,CEN,4100,0.27,0.60,0.08,settlement_balance
+CEN,CLR,4700,0.30,0.58,0.12,liquidity_line
+PAC,CLR,3900,0.30,0.58,0.10,liquidity_line
+STB,CEN,3100,0.33,0.70,0.18,reverse_repo
+STB,PAC,2700,0.33,0.70,0.17,reverse_repo
+AGR,MUN,900,0.40,0.20,0.05,cooperative_placement
+MUN,AGR,800,0.40,0.20,0.05,cooperative_placement

@@ -1,0 +1,6 @@
+id,name,type,total_assets,cash,liquid_assets,securities,loans,deposits,short_term_funding,long_term_debt,equity,rwa,insured_deposit_share,deposit_beta,market_depth,notes
+FLX,Flux Digital Bank,digital_bank,68500,2100,5300,21200,36100,57800,1800,2800,6100,44300,0.22,0.88,0.72,Concentrated technology deposits
+VTR,Venture Treasury Bank,digital_bank,51200,1600,4100,15700,28300,42400,2300,1900,4600,33100,0.18,0.92,0.68,Venture fund and startup clients
+NAT,National Settlement Bank,g_sib,310000,22400,31800,58900,184000,206000,42100,30100,26900,224000,0.76,0.35,1.80,Settlement and custody provider
+COM,Commonwealth Community Bank,community_bank,27400,2100,3500,4500,16800,23300,700,900,2500,18700,0.91,0.22,0.65,Granular insured deposits
+MON,Monarch Money Market Fund,money_market_fund,80500,6100,12400,50700,3000,0,59800,14500,6200,36100,0.00,0.15,1.35,Wholesale cash vehicle

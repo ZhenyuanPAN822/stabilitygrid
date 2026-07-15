@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="StabilityGrid — deterministic financial-system stress, liquidity, fire-sale, and contagion analysis with a bounded BYOK AI explainer.">
+  <title>StabilityGrid // System Stress & Contagion Lab</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <header class="command-bar">
+    <a class="wordmark" href="#source" aria-label="StabilityGrid home">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span><b>STABILITY</b><em>GRID</em><small>FINANCIAL-SYSTEM COMMAND MAP</small></span>
+    </a>
+    <div class="system-clock" aria-label="Local system status">
+      <span class="pulse-dot"></span>
+      <span><b>LOCAL ENGINE</b><small id="engineStatus">INITIALIZING</small></span>
+      <time id="clock">--:--:--</time>
+    </div>
+    <nav class="command-actions" aria-label="Application controls">
+      <button class="ghost-button" id="providerButton"><span class="button-index">P</span><b id="providerLabel">MOCK / OFFLINE</b></button>
+      <button class="ghost-button" id="historyButton"><span class="button-index">H</span><b>RUN ARCHIVE</b><i class="count" id="historyCount">0</i></button>
+    </nav>
+  </header>
+
+  <aside class="map-rail" aria-label="Workflow map">
+    <div class="rail-heading"><span>RUN PATH</span><b>SG–050</b></div>
+    <nav>
+      <a href="#source" class="rail-step is-active" data-section="source"><span>01</span><b>SOURCE</b><small>system files</small></a>
+      <a href="#stress" class="rail-step" data-section="stress"><span>02</span><b>STRESS</b><small>shock controls</small></a>
+      <a href="#map" class="rail-step" data-section="map"><span>03</span><b>MAP</b><small>contagion field</small></a>
+      <a href="#orders" class="rail-step" data-section="orders"><span>04</span><b>ORDERS</b><small>action plan</small></a>
+      <a href="#brief" class="rail-step" data-section="brief"><span>05</span><b>BRIEF</b><small>bounded AI</small></a>
+    </nav>
+    <div class="rail-key">
+      <span><i class="key-safe"></i>BUFFER</span>
+      <span><i class="key-watch"></i>WATCH</span>
+      <span><i class="key-fail"></i>DEFAULT</span>
+    </div>
+    <p>Deterministic calculations remain local. Provider keys stay in memory and are never stored in run history.</p>
+  </aside>
+
+  <main class="workspace">
+    <section class="workspace-section source-section" id="source">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="kicker"><span>AI × FINANCIAL STABILITY</span> / SYSTEMIC RISK WORKBENCH</p>
+          <h1><span>STABILITY</span><b>GRID</b></h1>
+          <p class="hero-deck">Trace solvency loss, deposit flight, bilateral defaults, funding withdrawal, and price-mediated fire sales—then find the smallest shock that breaks the system.</p>
+        </div>
+        <div class="hero-instrument" aria-label="Analytical scope">
+          <div class="radar-disc"><i></i><i></i><span>5×</span><small>REVERSE<br>SEARCH</small></div>
+          <dl>
+            <div><dt>CORE</dt><dd>DETERMINISTIC</dd></div>
+            <div><dt>NETWORK</dt><dd>DIRECTED / WEIGHTED</dd></div>
+            <div><dt>AI ROLE</dt><dd>EXPLANATION ONLY</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="section-cap">
+        <div><span class="cap-number">01</span><p class="eyebrow">SYSTEM INTAKE</p><h2>Load the balance-sheet field.</h2></div>
+        <div class="protocol-tag"><span>INPUT PROTOCOL</span><b>2× CSV + 1× JSON</b><small>Institution IDs must reconcile across both network files.</small></div>
+      </div>
+
+      <div class="intake-grid">
+        <section class="fixture-rack" aria-labelledby="fixtureTitle">
+          <header><p class="eyebrow">FIELD EXERCISES</p><h3 id="fixtureTitle">REALISTIC FIXTURES</h3><span id="fixtureCount">00</span></header>
+          <div class="fixture-list" id="fixtureList" aria-live="polite"></div>
+          <footer><span>All figures are synthetic.</span><b>NO NETWORK REQUIRED</b></footer>
+        </section>
+
+        <section class="intake-console" aria-label="Input files">
+          <header class="console-header">
+            <div><p class="eyebrow">ACTIVE SOURCE</p><h3 id="sourceTitle">NO FIELD LOADED</h3></div>
+            <span class="source-state" id="sourceState">WAITING</span>
+          </header>
+          <div class="file-grid">
+            <label class="file-port" data-kind="institutions">
+              <input type="file" id="institutionsFile" accept=".csv,text/csv">
+              <span class="file-code">I</span><span><b>INSTITUTIONS.CSV</b><small id="institutionsMeta">balance sheets + buffers</small></span><i>LOAD</i>
+            </label>
+            <label class="file-port" data-kind="exposures">
+              <input type="file" id="exposuresFile" accept=".csv,text/csv">
+              <span class="file-code">E</span><span><b>EXPOSURES.CSV</b><small id="exposuresMeta">lender → borrower edges</small></span><i>LOAD</i>
+            </label>
+            <label class="file-port" data-kind="scenario">
+              <input type="file" id="scenarioFile" accept=".json,application/json">
+              <span class="file-code">S</span><span><b>SCENARIO.JSON</b><small id="scenarioMeta">shock + threshold logic</small></span><i>LOAD</i>
+            </label>
+          </div>
+          <details class="scenario-editor">
+            <summary><span>RAW SCENARIO CHANNEL</span><b>INSPECT / EDIT JSON</b></summary>
+            <textarea id="scenarioJson" spellcheck="false" aria-label="Scenario JSON editor">{}</textarea>
+          </details>
+          <div class="quality-line" id="inputQuality">
+            <span><i></i>SOURCE READY</span><p>Choose a field exercise or load all three files.</p>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="workspace-section stress-section" id="stress">
+      <div class="section-cap compact-cap">
+        <div><span class="cap-number">02</span><p class="eyebrow">SHOCK CONTROL</p><h2>Set the pressure envelope.</h2></div>
+        <p class="section-note">Each control reruns the full solvency, liquidity, default-cascade, and reverse-stress pipeline. It does not edit the source file.</p>
+      </div>
+      <div class="stress-console">
+        <div class="shock-controls">
+          <label class="dial-control"><span><b>COMPOUND SEVERITY</b><output id="severityOut">1.00×</output></span><input type="range" id="severity" min="0" max="3" step="0.05" value="1"><small>Scales asset, runoff, withdrawal, and fire-sale shocks together.</small></label>
+          <label class="dial-control"><span><b>DEPOSIT RUNOFF</b><output id="runoffOut">10.0%</output></span><input type="range" id="runoff" min="0" max="0.5" step="0.005" value="0.1"><small>Base rate; uninsured deposits receive the scenario multiplier.</small></label>
+          <label class="dial-control"><span><b>FUNDING WITHDRAWAL</b><output id="fundingOut">24.0%</output></span><input type="range" id="funding" min="0" max="0.8" step="0.01" value="0.24"><small>Short-term wholesale funding plus network dependency effects.</small></label>
+          <label class="dial-control"><span><b>FIRE-SALE HAIRCUT</b><output id="haircutOut">16.0%</output></span><input type="range" id="haircut" min="0" max="0.6" step="0.005" value="0.16"><small>Endogenous market impact increases this base haircut.</small></label>
+        </div>
+        <aside class="run-module">
+          <div class="module-grid" aria-hidden="true"></div>
+          <p class="eyebrow">EXECUTION STACK</p>
+          <ol>
+            <li><span>01</span>MARK ASSETS + RUN DEPOSITS</li>
+            <li><span>02</span>RAISE CASH / APPLY HAIRCUT</li>
+            <li><span>03</span>ITERATE CREDIT + FUNDING EDGES</li>
+            <li><span>04</span>BISECT FIRST SYSTEM BREACH</li>
+          </ol>
+          <button class="run-button" id="runButton"><span>RUN FULL SYSTEM STRESS</span><b>⌁</b></button>
+          <button class="cancel-run" id="cancelRunButton" hidden>CANCEL CURRENT RUN</button>
+          <div class="run-progress" id="runProgress" hidden>
+            <div><span id="runPhase">STAGING</span><b id="runPercent">0%</b></div>
+            <progress id="runProgressBar" max="100" value="0"></progress>
+          </div>
+          <p class="run-foot">RUNS ARE CHECKPOINTED LOCALLY · API KEYS EXCLUDED</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="workspace-section map-section is-empty" id="map">
+      <div class="empty-map" id="emptyMap">
+        <div class="empty-radar"><i></i><i></i><i></i><span>∅</span></div>
+        <p class="eyebrow">NO COMPLETED RUN</p><h2>The contagion field is dark.</h2><p>Load a field exercise and execute the full system stress to activate the map.</p>
+      </div>
+      <div id="results" hidden>
+        <div class="results-command">
+          <div><p class="eyebrow">03 / LIVE SYSTEM MAP</p><h2 id="resultScenario">SCENARIO</h2><p id="resultMeta">—</p></div>
+          <div class="decision-badge" id="decisionBadge"><span>SYSTEM POSTURE</span><b>—</b><small>DETERMINISTIC OUTPUT</small></div>
+        </div>
+
+        <div class="metric-tape" id="metricTape">
+          <article><span>STABILITY INDEX</span><b id="metricStability">—</b><small>/100</small></article>
+          <article><span>DEFAULTS</span><b id="metricDefaults">—</b><small id="metricRounds">rounds —</small></article>
+          <article><span>EQUITY LOSS</span><b id="metricLoss">—</b><small id="metricLossAmount">—</small></article>
+          <article><span>LIQUIDITY GAP</span><b id="metricGap">—</b><small id="metricCurrency">—</small></article>
+          <article><span>AMPLIFICATION</span><b id="metricAmplification">—</b><small>after direct shock</small></article>
+          <article class="reverse-metric"><span>FIRST BREAK</span><b id="metricReverse">—</b><small>severity multiplier</small></article>
+        </div>
+
+        <div class="map-grid">
+          <article class="instrument-panel network-panel">
+            <header><div><p class="eyebrow">NETWORK FIELD / DIRECTED</p><h3>CONTAGION COMMAND MAP</h3></div><div class="panel-key"><span><i class="edge-key"></i>EXPOSURE</span><span><i class="node-key"></i>INSTITUTION</span></div></header>
+            <svg id="networkChart" viewBox="0 0 900 520" role="img" aria-label="Directed financial exposure network"></svg>
+            <div class="node-readout" id="nodeReadout"><span>SELECT NODE</span><b>Hover or click a node to inspect capital, liquidity, and network rank.</b></div>
+          </article>
+
+          <article class="instrument-panel matrix-panel">
+            <header><div><p class="eyebrow">BUFFER FIELD</p><h3>CAPITAL × LIQUIDITY</h3></div><span class="axis-note">POST-STRESS</span></header>
+            <svg id="matrixChart" viewBox="0 0 520 520" role="img" aria-label="Capital and liquidity matrix"></svg>
+            <footer><span><i class="key-safe"></i>RESILIENT</span><span><i class="key-watch"></i>BUFFER BREACH</span><span><i class="key-fail"></i>DEFAULT</span></footer>
+          </article>
+        </div>
+
+        <div class="cascade-grid">
+          <article class="instrument-panel timeline-panel">
+            <header><div><p class="eyebrow">TRANSMISSION LOG</p><h3>CASCADE TIMELINE</h3></div><b id="cascadeState">—</b></header>
+            <div class="cascade-timeline" id="cascadeTimeline"></div>
+          </article>
+          <article class="instrument-panel reverse-panel">
+            <header><div><p class="eyebrow">BISECTION / 24 PASSES</p><h3>REVERSE-STRESS GATE</h3></div></header>
+            <div class="threshold-gauge"><span class="gauge-safe">LAST SAFE</span><i id="thresholdNeedle"></i><span class="gauge-break">FIRST BREAK</span></div>
+            <div class="threshold-value"><b id="reverseValue">—</b><span>× COMPOUND SEVERITY</span></div>
+            <dl id="reverseDetails"></dl>
+            <p id="reverseMessage">—</p>
+          </article>
+        </div>
+
+        <article class="institution-ledger">
+          <header><div><p class="eyebrow">INSTITUTION LEDGER</p><h3>BUFFER ATTRITION BY NODE</h3></div><button id="rerunButton" class="small-command">RERUN WHAT-IF ↻</button></header>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>NODE</th><th>STATE</th><th>CAPITAL</th><th>LIQUIDITY</th><th>DIRECT LOSS</th><th>CP LOSS</th><th>FIRE SALE</th><th>DEFAULT ROUND</th></tr></thead>
+              <tbody id="institutionRows"></tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="workspace-section orders-section is-empty" id="orders">
+      <div class="section-cap compact-cap">
+        <div><span class="cap-number">04</span><p class="eyebrow">SYSTEM ORDERS</p><h2>Turn the map into accountable moves.</h2></div>
+        <p class="section-note">Every action carries a trigger, owner, next step, and reversal condition. No action is also a valid modeled outcome.</p>
+      </div>
+      <div class="orders-empty" id="ordersEmpty">RUN THE SYSTEM STRESS TO ISSUE AN ACTION PLAN.</div>
+      <div id="ordersContent" hidden>
+        <div class="action-stack" id="actionStack"></div>
+        <div class="export-bay">
+          <div><p class="eyebrow">DECISION PACK</p><b id="recordId">—</b><small>Calculation snapshot + assumptions + action IDs + limitations</small></div>
+          <div>
+            <button class="export-button" id="exportMarkdown">ACTION PLAN .MD</button>
+            <button class="export-button" id="exportRecord">DECISION RECORD .JSON</button>
+            <button class="export-button accent" id="exportAnalysis">FULL RUN .JSON</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="workspace-section brief-section" id="brief">
+      <div class="section-cap compact-cap">
+        <div><span class="cap-number">05</span><p class="eyebrow">BOUNDED AI BRIEF</p><h2>Explain the run. Never rewrite it.</h2></div>
+        <p class="section-note">The provider receives structured outputs and optional qualitative notes. It cannot alter the deterministic calculations or accept free-form financial-analysis prompts.</p>
+      </div>
+      <div class="brief-grid">
+        <section class="brief-console">
+          <header><div><span class="ai-orb"></span><p><b id="briefProvider">MOCK / OFFLINE</b><small>BYOK INTERPRETATION CHANNEL</small></p></div><button class="small-command" id="configureProvider">CONFIGURE</button></header>
+          <label class="notes-field"><span>QUALITATIVE NOTES / SOURCE-LABELED ONLY</span><textarea id="qualitativeNotes" placeholder="Example: Treasury confirms a committed central-bank facility is operationally tested.&#10;Example: Exposure file excludes derivatives replacement cost."></textarea><small>Notes are labeled as qualitative context and never treated as calculated evidence.</small></label>
+          <details class="ai-evidence-preview" id="aiEvidenceDetails">
+            <summary><span>PROVIDER PAYLOAD PREVIEW</span><b>ALLOWLISTED OUTPUTS ONLY</b></summary>
+            <p id="aiEvidenceDisclosure">Complete a deterministic run to inspect the exact payload. Raw source tables and credentials are excluded.</p>
+            <pre id="aiEvidencePreview">NO COMPLETED RUN</pre>
+            <button type="button" class="small-command" id="refreshAiPreview">REFRESH PREVIEW</button>
+          </details>
+          <label class="provider-consent"><input type="checkbox" id="providerConsent"><span>I understand that a network provider receives exactly the previewed payload and qualitative notes. Required for non-mock providers.</span></label>
+          <div class="ai-controls">
+            <button class="generate-button" id="generateBrief" disabled><span>GENERATE SYSTEM BRIEF</span><b>AI→</b></button>
+            <button class="cancel-ai" id="cancelAi" hidden>CANCEL PROVIDER JOB</button>
+          </div>
+          <div class="ai-progress" id="aiProgress" hidden><div><span id="aiPhase">QUEUED</span><b id="aiPercent">0%</b></div><progress id="aiProgressBar" max="100" value="0"></progress></div>
+          <div class="ai-error" id="aiError" hidden><b>PROVIDER CHANNEL ERROR</b><p></p><button id="retryAi">RETRY WITH CURRENT SETTINGS</button></div>
+        </section>
+        <article class="brief-paper" id="briefPaper">
+          <div class="brief-empty" id="briefEmpty"><span>AI</span><p>Complete a deterministic run, then ask a provider to translate the saved system state into an operator brief.</p><small>OFFLINE MOCK WORKS WITHOUT A KEY</small></div>
+          <div id="briefContent" hidden></div>
+        </article>
+        <aside class="usage-terminal">
+          <p class="eyebrow">TOKEN TELEMETRY</p>
+          <dl><div><dt>PROMPT</dt><dd id="promptTokens">0</dd></div><div><dt>COMPLETION</dt><dd id="completionTokens">0</dd></div><div><dt>TOTAL</dt><dd id="totalTokens">0</dd></div></dl>
+          <p>Usage is copied from the provider response. Mock counts are approximate character-based tokens.</p>
+          <div class="boundary-card"><b>MODEL BOUNDARY</b><span>CALCULATE</span><em>DENIED</em><span>EXPLAIN</span><em>ALLOWED</em></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="provider-dialog" id="providerDialog">
+    <form method="dialog" class="dialog-shell">
+      <header><div><p class="eyebrow">BYOK CHANNEL</p><h2>Provider uplink</h2></div><button value="cancel" class="icon-button" aria-label="Close provider settings">×</button></header>
+      <div class="privacy-banner"><span>KEY-FREE HISTORY</span><p>Your API key crosses only the local proxy for this request. It is never written to SQLite, logs, exports, or analysis bundles.</p></div>
+      <div class="provider-presets" id="providerPresets">
+        <button type="button" data-provider="mock" class="is-selected"><b>MOCK</b><small>offline</small></button>
+        <button type="button" data-provider="openai"><b>OPENAI</b><small>compatible</small></button>
+        <button type="button" data-provider="anthropic"><b>ANTHROPIC</b><small>native</small></button>
+        <button type="button" data-provider="openrouter"><b>OPENROUTER</b><small>compatible</small></button>
+        <button type="button" data-provider="deepseek"><b>DEEPSEEK</b><small>compatible</small></button>
+        <button type="button" data-provider="gemini"><b>GEMINI</b><small>native</small></button>
+        <button type="button" data-provider="custom"><b>CUSTOM</b><small>https / local</small></button>
+      </div>
+      <div class="provider-fields">
+        <label><span>ADAPTER</span><select id="providerAdapter"><option value="openai">OpenAI-compatible</option><option value="anthropic">Anthropic Messages</option><option value="gemini">Gemini generateContent</option></select></label>
+        <label><span>MODEL</span><input id="providerModel" autocomplete="off" value="stabilitygrid-mock"></label>
+        <label class="wide"><span>BASE URL</span><input id="providerBaseUrl" autocomplete="off" value="mock://stabilitygrid"></label>
+        <label class="wide"><span>API KEY</span><div class="secret-input"><input type="password" id="providerApiKey" autocomplete="off" value="mock"><button type="button" id="toggleKey">SHOW</button></div><small>Held in page memory only; reload clears it.</small></label>
+      </div>
+      <div class="provider-test" id="providerTest"><span>NOT TESTED</span><p>Use the offline mock or validate your key/model before generating.</p></div>
+      <footer><button type="button" class="test-button" id="testProvider">TEST KEY + MODEL</button><span></span><button value="cancel" class="dialog-cancel">CANCEL</button><button type="button" class="dialog-save" id="saveProvider">USE THIS CHANNEL</button></footer>
+    </form>
+  </dialog>
+
+  <div class="drawer-scrim" id="drawerScrim" hidden></div>
+  <aside class="history-drawer" id="historyDrawer" aria-hidden="true">
+    <header><div><p class="eyebrow">LOCAL RUN ARCHIVE</p><h2>Resume a checkpoint</h2></div><button class="icon-button" id="closeHistory" aria-label="Close history">×</button></header>
+    <div class="archive-safety"><span>SQLite</span><p>Analysis inputs and outputs are stored locally. Provider credentials are recursively stripped before persistence.</p></div>
+    <div class="history-list" id="historyList"></div>
+  </aside>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <script type="module" src="/src/app.js"></script>
+</body>
+</html>
